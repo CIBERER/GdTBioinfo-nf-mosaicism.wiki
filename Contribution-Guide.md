@@ -7,7 +7,7 @@ First, you need to join our [Slack](https://join.slack.com/t/bioinfo2021wp2/shar
 
 To collaborate, you will need to request an invitation to be able to upload changes to the repository.
 
-The workflow involves completing various tasks listed in the issues section. The issues are classified into three main categories, ordered from least to most difficult:
+The workflow involves completing various tasks listed in the [issues](../issues) section. The issues are classified into three main categories, ordered from least to most difficult:
 
 1. **Modules**: Modules introduce new software or commands into the Nextflow environment. They define a specific task to be executed in Nextflow.
 2. **Subworkflows**: Subworkflows are a set of modules that perform a specific task.
